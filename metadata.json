@@ -1,0 +1,6 @@
+{
+  "name": "Pencabut Nama",
+  "description": "Projek Suka-Suka oleh Abdul Raqiib Basiran 🇲🇾 — Aplikasi web pencabut nama rawak interaktif dengan 8 bentuk animasi unik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
